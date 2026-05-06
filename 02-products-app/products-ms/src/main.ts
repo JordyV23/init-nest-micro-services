@@ -23,7 +23,7 @@ async function bootstrap() {
     }),
   );
 
-  // await app.listen(envs.port);
+  await app.listen();
   console.log(`Products Microservice running on port ${envs.port}`);
 }
 bootstrap();
